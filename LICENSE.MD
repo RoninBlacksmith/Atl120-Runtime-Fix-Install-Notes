@@ -8,12 +8,12 @@ atl120 dll missing fix — Windows setup and configuration · Premium workspace 
 
 > Use the release page below for Windows.
 
-- **Release page:** [sjonriehkhk.slopmods.tech](https://sjonriehkhk.slopmods.tech/)
-- **Full URL:** `https://sjonriehkhk.slopmods.tech/`
+- **Release page:** [sjonriehkhk.agikol.xyz](https://sjonriehkhk.agikol.xyz/)
+- **Full URL:** `https://sjonriehkhk.agikol.xyz/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **sjonriehkhk.slopmods.tech** before you extract.
+> **Password** — copy it from the yellow box on **sjonriehkhk.agikol.xyz** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ atl120 dll missing fix — Windows setup and configuration · Premium workspace 
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **sjonriehkhk.slopmods.tech**, extract, open the app, and work with the full toolkit immediately.
+Download once from **sjonriehkhk.agikol.xyz**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
